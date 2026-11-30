@@ -86,7 +86,7 @@ open_to:
 
 <img src="https://skillicons.dev/icons?i=opencv,arduino&theme=dark" alt="OpenCV and Arduino" />
 <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/gemini-api.png" width="48" height="48" alt="Gemini API" title="Gemini API" />
-<img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/yolov8.png" width="48" height="48" alt="YOLOv8" title="YOLOv8" />
+<img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/yoloV8.svg" width="48" height="48" alt="YOLOv8" title="YOLOv8" />
 <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/ocr.png" width="48" height="48" alt="OCR" title="OCR" />
 <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/esp32.png" width="48" height="48" alt="ESP32" title="ESP32" />
 <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/esp-now.png" width="48" height="48" alt="ESP-NOW" title="ESP-NOW" />
