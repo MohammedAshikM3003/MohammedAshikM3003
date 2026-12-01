@@ -76,7 +76,7 @@ open_to:
 **[ Backend and APIs ]**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask&theme=dark" alt="Backend" />
-<img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/rest-api.png" width="48" height="48" alt="REST API" title="REST API" />
+<img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/rest-api.svg" width="48" height="48" alt="REST API" title="REST API" />
 
 **[ Databases ]**
 
@@ -200,7 +200,7 @@ Data Structures and Algorithms | DBMS | OOP | Computer Networks
       <b>Tech Stack</b><br>
       <img src="https://skillicons.dev/icons?i=python,fastapi,react,opencv,arduino&theme=dark" alt="Cynexis tech stack" />
       <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/esp.svg" width="48" height="48" alt="ESP32" title="ESP32" />
-      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/yolov8.svg" width="48" height="48" alt="YOLOv8" title="YOLOv8" />
+      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/yoloV8.svg" width="48" height="48" alt="YOLOv8" title="YOLOv8" />
     </td>
   </tr>
 </table>
