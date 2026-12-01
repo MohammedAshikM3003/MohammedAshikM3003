@@ -159,7 +159,7 @@ Data Structures and Algorithms | DBMS | OOP | Computer Networks
       </ul>
       <b>Tech Stack</b><br>
       <img src="https://skillicons.dev/icons?i=react,nodejs,express,python,mongodb&theme=dark" alt="Placement Portal tech stack" />
-      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/ocr.png" width="48" height="48" alt="OCR" title="OCR" />
+      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/ocr.svg" width="48" height="48" alt="OCR" title="OCR" />
     </td>
   </tr>
 </table>
@@ -199,9 +199,8 @@ Data Structures and Algorithms | DBMS | OOP | Computer Networks
       </ul>
       <b>Tech Stack</b><br>
       <img src="https://skillicons.dev/icons?i=python,fastapi,react,opencv,arduino&theme=dark" alt="Cynexis tech stack" />
-      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/esp32.png" width="48" height="48" alt="ESP32" title="ESP32" />
-      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/esp-now.png" width="48" height="48" alt="ESP-NOW" title="ESP-NOW" />
-      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/yolov8.png" width="48" height="48" alt="YOLOv8" title="YOLOv8" />
+      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/esp.svg" width="48" height="48" alt="ESP32" title="ESP32" />
+      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/yolov8.svg" width="48" height="48" alt="YOLOv8" title="YOLOv8" />
     </td>
   </tr>
 </table>
@@ -242,8 +241,8 @@ Data Structures and Algorithms | DBMS | OOP | Computer Networks
       </ul>
       <b>Tech Stack</b><br>
       <img src="https://skillicons.dev/icons?i=python,flask,js,firebase&theme=dark" alt="MeetingMapper tech stack" />
-      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/gemini-api.png" width="48" height="48" alt="Gemini API" title="Gemini API" />
-      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/rest-api.png" width="48" height="48" alt="REST API" title="REST API" />
+      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/gemini-api.svg" width="48" height="48" alt="Gemini API" title="Gemini API" />
+      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/rest-api.svg" width="48" height="48" alt="REST API" title="REST API" />
     </td>
   </tr>
 </table>
@@ -279,7 +278,7 @@ Data Structures and Algorithms | DBMS | OOP | Computer Networks
       </ul>
       <b>Tech Stack</b><br>
       <img src="https://skillicons.dev/icons?i=firebase,solidity,js&theme=dark" alt="GovChain tech stack" />
-      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/ethereum.png" width="48" height="48" alt="Ethereum" title="Ethereum" />
+      <img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/ethereum.svg" width="48" height="48" alt="Ethereum" title="Ethereum" />
     </td>
   </tr>
 </table>
