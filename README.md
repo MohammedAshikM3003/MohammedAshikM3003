@@ -94,7 +94,7 @@ open_to:
 **[ Blockchain ]**
 
 <img src="https://skillicons.dev/icons?i=solidity&theme=dark" alt="Solidity" />
-<img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/ethereum.png" width="48" height="48" alt="Ethereum" title="Ethereum" />
+<img src="https://raw.githubusercontent.com/MohammedAshikM3003/MohammedAshikM3003/main/assets/icons/ethereum.svg" width="48" height="48" alt="Ethereum" title="Ethereum" />
 
 **[ Tools and Deployment ]**
 
